@@ -1,0 +1,51 @@
+{
+  "uat": {
+    "baseUrl": "https://ec-uat.brokerengage.net/hub/",
+    "username": "sunpreet@mailinator.com",
+    "password": "P@ssword123!",
+    "username1":"sunpreet.bhatiya@speridian.com",
+    "password1":"P@ssword123!",
+    "username2":"anandha@mailinator.com",
+    "password2":"P@ssword123!",
+    "username3":"anandhakumar.r@speridian.com",
+    "password3":"P@ssword123!",
+    "username4":"CEProUserR",
+    "password4":"P@ssword123!"
+
+  },
+
+  "prod": {
+    "baseUrl": "https://customer.engagecloud.ai/hub/",
+    "username": "sunpreet.bhatiya@speridian.com",
+    "password": "P@ssword123!",
+    "username1":"sunpreet.bhatiya@speridian.com",
+    "password1":"P@ssword123!",
+    "username2":"neha.kottawar@speridian.com",
+    "password2":"P@ssword123!",
+    "username3":"sunpreet.bhatiya@speridian.com",
+    "password3":"P@ssword123!",
+    "username4":"CEuseroneCTI",
+    "password4":"P@ssword123!"
+
+  } ,
+
+   "demo":{
+    "baseUrl": "https://ec-demo.brokerengage.net/hub/",
+    "username": "kalpit.dantara@truecoverage.com",
+    "password": "Password@1",
+    "username1":"kalpit.dantara@truecoverage.com",
+    "password1":"Password@1",
+    "username2":"kalpit.dantara@engagecloud.ai",
+    "password2":"Password@1",
+    "username3":"kalpit.dantara@engagecloud.ai",
+    "password3":"Password@1",
+    "username4":"CEUseranand",
+    "password4":"P@ssword123!"
+
+  }
+
+
+  }
+
+
+

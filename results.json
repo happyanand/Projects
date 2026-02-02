@@ -1,0 +1,627 @@
+{
+  "config": {
+    "configFile": "C:\\Users\\anandhakumar.r\\Cucumber\\ec_regression\\playwright.config.js",
+    "rootDir": "C:/Users/anandhakumar.r/Cucumber/ec_regression/tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "./playwright-report",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "C:/Users/anandhakumar.r/Cucumber/ec_regression/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/Users/anandhakumar.r/Cucumber/ec_regression/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 600000
+      }
+    ],
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.57.0",
+    "workers": 4,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "EC_CTI_Outbound.spec.js",
+      "file": "EC_CTI_Outbound.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Outbound_Conference_Available_Agent_End_for_Agent_and_Self_Conference_Favorite_Number_and_Number_Dialer",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 540000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 320837,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"68873454\"\u001b[39m\nReceived: \u001b[31m\"(928) 493-0338\"\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"68873454\"\u001b[39m\nReceived: \u001b[31m\"(928) 493-0338\"\u001b[39m\n    at C:\\Users\\anandhakumar.r\\Cucumber\\ec_regression\\tests\\EC_CTI_Outbound.spec.js:1688:23",
+                    "location": {
+                      "file": "C:\\Users\\anandhakumar.r\\Cucumber\\ec_regression\\tests\\EC_CTI_Outbound.spec.js",
+                      "column": 23,
+                      "line": 1688
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 1686 |\u001b[39m     console\u001b[33m.\u001b[39mlog(\u001b[32m\"Tonumber2:\"\u001b[39m\u001b[33m+\u001b[39m\u001b[33mTonumber2\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 1687 |\u001b[39m     console\u001b[33m.\u001b[39mlog(\u001b[32m\"Second Number:\"\u001b[39m\u001b[33m+\u001b[39m \u001b[33mSecondNumber\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 1688 |\u001b[39m     expect(\u001b[33mTonumber2\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[33mSecondUserNumber\u001b[39m\u001b[33m.\u001b[39mtrim())\u001b[33m;\u001b[39m\n \u001b[90m      |\u001b[39m                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 1689 |\u001b[39m     console\u001b[33m.\u001b[39mlog(\u001b[32m\"To Number is verified in CallLogs\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 1690 |\u001b[39m     \u001b[36mconst\u001b[39m \u001b[33mCallStatus2\u001b[39m \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m secondPage\u001b[33m.\u001b[39mlocator(\u001b[32m\"//span[contains(.,'\"\u001b[39m\u001b[33m+\u001b[39mtimeString2\u001b[33m+\u001b[39m\u001b[32m\"')]/ancestor::tr/td[7]/span\"\u001b[39m)\u001b[33m.\u001b[39mtextContent()\u001b[33m;\u001b[39m\n \u001b[90m 1691 |\u001b[39m     console\u001b[33m.\u001b[39mlog(\u001b[33mCallStatus2\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\anandhakumar.r\\Cucumber\\ec_regression\\tests\\EC_CTI_Outbound.spec.js",
+                        "column": 23,
+                        "line": 1688
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"68873454\"\u001b[39m\nReceived: \u001b[31m\"(928) 493-0338\"\u001b[39m\n\n\u001b[0m \u001b[90m 1686 |\u001b[39m     console\u001b[33m.\u001b[39mlog(\u001b[32m\"Tonumber2:\"\u001b[39m\u001b[33m+\u001b[39m\u001b[33mTonumber2\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 1687 |\u001b[39m     console\u001b[33m.\u001b[39mlog(\u001b[32m\"Second Number:\"\u001b[39m\u001b[33m+\u001b[39m \u001b[33mSecondNumber\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 1688 |\u001b[39m     expect(\u001b[33mTonumber2\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[33mSecondUserNumber\u001b[39m\u001b[33m.\u001b[39mtrim())\u001b[33m;\u001b[39m\n \u001b[90m      |\u001b[39m                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 1689 |\u001b[39m     console\u001b[33m.\u001b[39mlog(\u001b[32m\"To Number is verified in CallLogs\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 1690 |\u001b[39m     \u001b[36mconst\u001b[39m \u001b[33mCallStatus2\u001b[39m \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m secondPage\u001b[33m.\u001b[39mlocator(\u001b[32m\"//span[contains(.,'\"\u001b[39m\u001b[33m+\u001b[39mtimeString2\u001b[33m+\u001b[39m\u001b[32m\"')]/ancestor::tr/td[7]/span\"\u001b[39m)\u001b[33m.\u001b[39mtextContent()\u001b[33m;\u001b[39m\n \u001b[90m 1691 |\u001b[39m     console\u001b[33m.\u001b[39mlog(\u001b[33mCallStatus2\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\anandhakumar.r\\Cucumber\\ec_regression\\tests\\EC_CTI_Outbound.spec.js:1688:23\u001b[22m"
+                    }
+                  ],
+                  "stdout": [
+                    {
+                      "text": "===== STARTING TEST: Outbound_Conference_Available_Agent_End_for_Agent_and_Self_Conference_Favorite_Number_and_Number_Dialer =====\n"
+                    },
+                    {
+                      "text": "URL:-https://customer.engagecloud.ai/hub/\n"
+                    },
+                    {
+                      "text": "UserName2:-neha.kottawar@speridian.com\n"
+                    },
+                    {
+                      "text": "Password2:-P@ssword123!\n"
+                    },
+                    {
+                      "text": "UserName3:-sunpreet.bhatiya@speridian.com\n"
+                    },
+                    {
+                      "text": "Password3:-P@ssword123!\n"
+                    },
+                    {
+                      "text": "UserName4:-CEuseroneCTI\n"
+                    },
+                    {
+                      "text": "Password4:-P@ssword123!\n"
+                    },
+                    {
+                      "text": "Sign-in\n"
+                    },
+                    {
+                      "text": "✅ Login is successful.\n"
+                    },
+                    {
+                      "text": "Current URL: https://customer.engagecloud.ai/hub/home\n"
+                    },
+                    {
+                      "text": "🎧 Mic device available: \u001b[33mtrue\u001b[39m\n"
+                    },
+                    {
+                      "text": "Clicked on User\n"
+                    },
+                    {
+                      "text": "Successfully Clicked on Change Organization\n"
+                    },
+                    {
+                      "text": "Successfully Visible Organization\n"
+                    },
+                    {
+                      "text": "Successfully Clicked on Organization\n"
+                    },
+                    {
+                      "text": "Current Status:Available\n"
+                    },
+                    {
+                      "text": "User is already in Available Status\n"
+                    },
+                    {
+                      "text": "username1:AnandhaKumar EnhanceHealth \n"
+                    },
+                    {
+                      "text": "FirstNumber(986) 300-5141\n"
+                    },
+                    {
+                      "text": "FirstUser Number:79142331\n"
+                    },
+                    {
+                      "text": "cleanText1:79142331\n"
+                    },
+                    {
+                      "text": "Sign-in\n"
+                    },
+                    {
+                      "text": "✅ Login is successful.\n"
+                    },
+                    {
+                      "text": "Clicked on User\n"
+                    },
+                    {
+                      "text": "Successfully Clicked on Change Organization\n"
+                    },
+                    {
+                      "text": "Successfully Visible Organization\n"
+                    },
+                    {
+                      "text": "Successfully Clicked on Organization\n"
+                    },
+                    {
+                      "text": "User is already in Available Status\n"
+                    },
+                    {
+                      "text": "username2:Sunpreet EnhanceHealth \n"
+                    },
+                    {
+                      "text": "SecondNumber(601) 647-4381\n"
+                    },
+                    {
+                      "text": "SecondUser Number:68873454\n"
+                    },
+                    {
+                      "text": "68873454\n"
+                    },
+                    {
+                      "text": "Benefitalign :: MME\n"
+                    },
+                    {
+                      "text": "✅ Login is successful.\n"
+                    },
+                    {
+                      "text": "ThirdUser Number\n\t\t\t\t\t\t\t(928) 493-0338\n\t\t\t\t\t\t\n"
+                    },
+                    {
+                      "text": "cleanText3:(928) 493-0338\n"
+                    },
+                    {
+                      "text": "-------Outbound_Conference_Available_Agent Started-----------\n"
+                    },
+                    {
+                      "text": "-----Successfully Clicked  Reports-----\n"
+                    },
+                    {
+                      "text": "Current time in USA (Eastern Time - New York): 05:36:24 AM\n"
+                    },
+                    {
+                      "text": "time:05:36:24 AM\n"
+                    },
+                    {
+                      "text": "numberValidation1 (986) 300-5141\n"
+                    },
+                    {
+                      "text": "FirstNumber (986) 300-5141\n"
+                    },
+                    {
+                      "text": "Assertion is done for number\n"
+                    },
+                    {
+                      "text": "Clicked on Add Conference Icon\n"
+                    },
+                    {
+                      "text": "firstName:Sunpreet\n"
+                    },
+                    {
+                      "text": "Second Number(601) 647-4381\n"
+                    },
+                    {
+                      "text": "Current time in USA (Eastern Time - New York): 05:36:47 AM\n"
+                    },
+                    {
+                      "text": "05:36:47 AM\n"
+                    },
+                    {
+                      "text": "numberValidation2(928) 493-0338\n"
+                    },
+                    {
+                      "text": "Assertion is done for number\n"
+                    },
+                    {
+                      "text": "ThirdUser number is visible in disposition\n"
+                    },
+                    {
+                      "text": "Clicked on Expand Icon\n"
+                    },
+                    {
+                      "text": "dialercallstatus Call Ended\n"
+                    },
+                    {
+                      "text": "Clicked on Disconnected button\n"
+                    },
+                    {
+                      "text": "01/29/2026, 05:36:47 AM\n"
+                    },
+                    {
+                      "text": "timeString1:05:36:47 AM\n"
+                    },
+                    {
+                      "text": "time:05:36:24 AM\n"
+                    },
+                    {
+                      "text": "-----Call Logs Clicked Successfully-----\n"
+                    },
+                    {
+                      "text": "Successfully Refreshed\n"
+                    },
+                    {
+                      "text": "Time:05:36\n"
+                    },
+                    {
+                      "text": " Outbound \n"
+                    },
+                    {
+                      "text": "Call Direction is verified in CallLogs\n"
+                    },
+                    {
+                      "text": "FromNumber1 79142331\n"
+                    },
+                    {
+                      "text": "cleanText1:79142331\n"
+                    },
+                    {
+                      "text": "From Number is verified in CallLogs\n"
+                    },
+                    {
+                      "text": "ToNumber1: (928) 493-0338\n"
+                    },
+                    {
+                      "text": "cleanText3:(928) 493-0338\n"
+                    },
+                    {
+                      "text": "Tonumber1:(928) 493-0338\n"
+                    },
+                    {
+                      "text": "ThirdUser Number:\n\t\t\t\t\t\t\t(928) 493-0338\n\t\t\t\t\t\t\n"
+                    },
+                    {
+                      "text": "To Number is verified in CallLogs\n"
+                    },
+                    {
+                      "text": "CustomerName: AnonymousMJAXZ Anonymous \n"
+                    },
+                    {
+                      "text": "AgentName: Sunpreet EnhanceHealth \n"
+                    },
+                    {
+                      "text": "username2:Sunpreet EnhanceHealth \n"
+                    },
+                    {
+                      "text": "Call Completed \n"
+                    },
+                    {
+                      "text": "To Number is verified in CallLogs\n"
+                    },
+                    {
+                      "text": "-------Outbound_Conference_Available_Agent Ended-----------\n"
+                    },
+                    {
+                      "text": "Expand Icon is not visible\n"
+                    },
+                    {
+                      "text": "Clicked on Disconnected button\n"
+                    },
+                    {
+                      "text": "01/29/2026, 05:36:30 AM\n"
+                    },
+                    {
+                      "text": "timeString:05:36:30 AM\n"
+                    },
+                    {
+                      "text": "-----Call Logs Clicked Successfully-----\n"
+                    },
+                    {
+                      "text": " Outbound \n"
+                    },
+                    {
+                      "text": "Call Direction is verified in CallLogs\n"
+                    },
+                    {
+                      "text": "FromNumber 79142331\n"
+                    },
+                    {
+                      "text": "From Number is verified in CallLogs\n"
+                    },
+                    {
+                      "text": "ToNumber: (928) 493-0338\n"
+                    },
+                    {
+                      "text": "cleanText3:(928) 493-0338\n"
+                    },
+                    {
+                      "text": "ThirdUser Number:(928) 493-0338\n"
+                    },
+                    {
+                      "text": "To Number is verified in CallLogs\n"
+                    },
+                    {
+                      "text": "CustomerName1: AnonymousMJAXZ Anonymous \n"
+                    },
+                    {
+                      "text": "AgentName1: AnandhaKumar EnhanceHealth \n"
+                    },
+                    {
+                      "text": "username1:AnandhaKumar EnhanceHealth \n"
+                    },
+                    {
+                      "text": "Call Completed \n"
+                    },
+                    {
+                      "text": "To Number is verified in CallLogs\n"
+                    },
+                    {
+                      "text": "-----Call Logs Details Started-----\n"
+                    },
+                    {
+                      "text": "Successfully clicked on From Number\n"
+                    },
+                    {
+                      "text": "Play button not in Call Log details\n"
+                    },
+                    {
+                      "text": "Current time in USA (Eastern Time - New York): 05:37:35 AM\n"
+                    },
+                    {
+                      "text": "05:37:35 AM\n"
+                    },
+                    {
+                      "text": "numberValidation5 (986) 300-5141\n"
+                    },
+                    {
+                      "text": "Assertion is done for number\n"
+                    },
+                    {
+                      "text": "-------Outbound Add Conference Favorite Number Started-----------\n"
+                    },
+                    {
+                      "text": "Second Number(601) 647-4381\n"
+                    },
+                    {
+                      "text": "Current time in USA (Eastern Time - New York): 05:37:51 AM\n"
+                    },
+                    {
+                      "text": "time2:05:37:51 AM\n"
+                    },
+                    {
+                      "text": "numberValidation3(928) 493-0338\n"
+                    },
+                    {
+                      "text": "Assertion is done for number\n"
+                    },
+                    {
+                      "text": "Firstuser number is visible in disposition\n"
+                    },
+                    {
+                      "text": "Clicked on Disconnected button\n"
+                    },
+                    {
+                      "text": "01/29/2026, 05:37:53 AM\n"
+                    },
+                    {
+                      "text": "timeString3:05:37:53 AM\n"
+                    },
+                    {
+                      "text": "time2:05:37:51 AM\n"
+                    },
+                    {
+                      "text": "-----Call Logs Clicked Successfully-----\n"
+                    },
+                    {
+                      "text": "Successfully Refreshed\n"
+                    },
+                    {
+                      "text": "CallDirection3: Outbound \n"
+                    },
+                    {
+                      "text": "Call Direction is verified in CallLogs\n"
+                    },
+                    {
+                      "text": "FromNumber3 79142331\n"
+                    },
+                    {
+                      "text": "cleanText2:68873454\n"
+                    },
+                    {
+                      "text": "From Number is verified in CallLogs\n"
+                    },
+                    {
+                      "text": "ToNumber3: (928) 493-0338\n"
+                    },
+                    {
+                      "text": "cleanText2:68873454\n"
+                    },
+                    {
+                      "text": "Tonumber3:(928) 493-0338\n"
+                    },
+                    {
+                      "text": "ThirdUser Number:\n\t\t\t\t\t\t\t(928) 493-0338\n\t\t\t\t\t\t\n"
+                    },
+                    {
+                      "text": "To Number is verified in CallLogs\n"
+                    },
+                    {
+                      "text": "Call Completed \n"
+                    },
+                    {
+                      "text": "To Number is verified in CallLogs\n"
+                    },
+                    {
+                      "text": "-------Outbound Add Conference Favorite Number Ended-----------\n"
+                    },
+                    {
+                      "text": "Clicked on Expand Icon\n"
+                    },
+                    {
+                      "text": "-------Outbound Add Conference Number Dialer Started-----------\n"
+                    },
+                    {
+                      "text": "SecondUser Number(601) 647-4381\n"
+                    },
+                    {
+                      "text": "Current time in USA (Eastern Time - New York): 05:38:17 AM\n"
+                    },
+                    {
+                      "text": "time3:05:38:17 AM\n"
+                    },
+                    {
+                      "text": "numberValidation4(928) 493-0338\n"
+                    },
+                    {
+                      "text": "Assertion is done for number\n"
+                    },
+                    {
+                      "text": "nameValidationAnonymousMJAXZ Anonymous\n"
+                    },
+                    {
+                      "text": "Assertion is done for Name\n"
+                    },
+                    {
+                      "text": "ThirdUserNumber is visible in disposition\n"
+                    },
+                    {
+                      "text": "Clicked on Disconnected button\n"
+                    },
+                    {
+                      "text": "01/29/2026, 05:37:53 AM\n"
+                    },
+                    {
+                      "text": "timeString2:05:37:53 AM\n"
+                    },
+                    {
+                      "text": "time3:05:38:17 AM\n"
+                    },
+                    {
+                      "text": "-----Call Logs Clicked Successfully-----\n"
+                    },
+                    {
+                      "text": " Outbound \n"
+                    },
+                    {
+                      "text": "Call Direction is verified in CallLogs\n"
+                    },
+                    {
+                      "text": "FromNumber2 79142331\n"
+                    },
+                    {
+                      "text": "From Number is verified in CallLogs\n"
+                    },
+                    {
+                      "text": "ToNumber2: (928) 493-0338\n"
+                    },
+                    {
+                      "text": "cleanText2:68873454\n"
+                    },
+                    {
+                      "text": "Tonumber2:(928) 493-0338\n"
+                    },
+                    {
+                      "text": "Second Number:(601) 647-4381\n"
+                    },
+                    {
+                      "text": "===== FINISHED TEST: Outbound_Conference_Available_Agent_End_for_Agent_and_Self_Conference_Favorite_Number_and_Number_Dialer =====\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-29T10:33:14.233Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\anandhakumar.r\\Cucumber\\ec_regression\\test-results\\EC_CTI_Outbound-Outbound-C-d2497-te-Number-and-Number-Dialer\\test-failed-2.png"
+                    },
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\anandhakumar.r\\Cucumber\\ec_regression\\test-results\\EC_CTI_Outbound-Outbound-C-d2497-te-Number-and-Number-Dialer\\test-failed-1.png"
+                    },
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\anandhakumar.r\\Cucumber\\ec_regression\\test-results\\EC_CTI_Outbound-Outbound-C-d2497-te-Number-and-Number-Dialer\\test-failed-3.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\anandhakumar.r\\Cucumber\\ec_regression\\test-results\\EC_CTI_Outbound-Outbound-C-d2497-te-Number-and-Number-Dialer\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\anandhakumar.r\\Cucumber\\ec_regression\\test-results\\EC_CTI_Outbound-Outbound-C-d2497-te-Number-and-Number-Dialer\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\anandhakumar.r\\Cucumber\\ec_regression\\tests\\EC_CTI_Outbound.spec.js",
+                    "column": 23,
+                    "line": 1688
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "dd6c53d0c78d3c085cb3-7423bce04bef7b131114",
+          "file": "EC_CTI_Outbound.spec.js",
+          "line": 895,
+          "column": 6
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-01-29T10:33:12.077Z",
+    "duration": 342286.197,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

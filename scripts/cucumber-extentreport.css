@@ -1,0 +1,43 @@
+/* Simple style overrides to make the Cucumber HTML report look closer to an ExtentReport-like visual
+   This file is injected by the multiple-cucumber-html-reporter via the generate script.
+*/
+body {
+  --primary: #1E88E5; /* Extent-like blue */
+  --accent: #0b486b;
+  background-color: #f6f8fb;
+}
+ 
+.navigator {
+  background: linear-gradient(90deg, #0b486b, #1e88e5);
+}
+ 
+.header .brand {
+  color: #fff !important;
+}
+ 
+.report-name {
+  font-weight: 600;
+  color: #ffffff;
+}
+ 
+.custom-data .card-body {
+  background: linear-gradient(180deg, #ffffff, #f2f8ff);
+  border-radius: 6px;
+  box-shadow: 0 6px 20px rgba(30,136,229,0.12);
+}
+ 
+.status-box .passed-color { background: #4caf50 !important; }
+.status-box .failed-color { background: #f44336 !important; }
+.status-box .skipped-color { background: #ff9800 !important; }
+ 
+.feature, .scenario { border-radius: 6px; }
+ 
+.feature .title, .feature .meta {
+  color: #2f2f2f;
+}
+ 
+.footer {
+  color: #666;
+}
+ 
+ 
